@@ -6,7 +6,7 @@ Run holds ongoing responsibilities and direction; Deliver develops and maintains
 
 `structure.yaml` is the authoritative map of this starter's default structure and creation timing. Read it for project instantiation and structural changes, not every chat start. It is not a runtime engine, access control, project status, task list, decision log or identity store. AGENTS files describe behavior and boundaries; working files hold current memory. Optional 010 intake, 011 weekly planning, naming, librarian and reviewers are services, not pre-created chats.
 
-Public name, branding, license and final packaging remain decisions for the maintainer. No license is selected. A possible future mailbox for sharing system experience between instances is not part of this starter.
+TACS is released under the [MIT License](../LICENSE). A possible future mailbox for sharing system experience between instances is not part of this starter.
 
 ## Placement and lifecycle
 

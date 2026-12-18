@@ -2,6 +2,8 @@
 
 *Keep the work in files. Pick it up in a fresh chat.*
 
+**TACS** is an open-source project by Henrik Ekstam, author of the forthcoming book *Escaping Sisyphus*. [Read more at Sisyphus to Success](https://sisyphus2success.com/).
+
 TACS is a starter kit for coordinating AI-assisted work in plain files. Start with one task and one workspace. Keep decisions, progress and the next step in a short `CURRENT.md`, then give your next chat that file and the relevant working documents.
 
 Try the [offline walkthrough](walkthrough.html) and its fictional project. The optional [dashboard demo](dashboard/index.html) shows how a weekly plan can link to the files where work happens.
@@ -34,3 +36,7 @@ Renaming or moving an existing workspace? Read the short
 [relocation and access checklist](RELOCATING.md) before changing paths or app projects.
 
 See [release notes](RELEASE_NOTES.md) for what this candidate covers.
+
+## License
+
+TACS is released under the [MIT License](LICENSE).
