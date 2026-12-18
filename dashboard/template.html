@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workspace dashboard</title>
+<style>
+body { margin: 0; color: #233238; background: #edf4f1; font: 1rem/1.6 system-ui, sans-serif; }
+main { max-width: 58rem; margin: auto; padding: 3rem 1.25rem; }
+h1 { margin: 0; font-size: clamp(2rem, 6vw, 3.2rem); line-height: 1.15; }
+h2 { margin-top: 0; font-size: 1.25rem; }
+a { color: #00614e; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; }
+section { background: white; border: 1px solid #c9dbd4; border-radius: .7rem; margin-block: 1rem; padding: 1.2rem; }
+footer { color: #38564d; }
+</style>
+<main>
+<h1>Workspace dashboard</h1>
+<p>Open the workspace files from your weekly focus.</p>
+<section><h2>Weekly focus</h2>{{FOCUS}}</section>
+<div class="grid">
+<section><h2>Calendar</h2>{{CALENDAR}}</section>
+<section><h2>Progress</h2>{{PROGRESS}}</section>
+</div>
+<footer><a href="{{WEEK_LINK}}">Weekly plan source</a> · <a href="../walkthrough.html">Walkthrough</a> · <a href="README.md">Setup</a></footer>
+</main>
+</html>

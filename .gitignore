@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+.obsidian/
+.env
+.env.*
+dashboard/.index-*.tmp

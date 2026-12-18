@@ -1,0 +1,31 @@
+schema_version: 1
+workspace: work
+entry_points:
+  start: START.md
+  instructions: AGENTS.md
+  current_state: CURRENT.md
+  architecture: ARCHITECTURE.md
+areas:
+  run:
+    directory: run/
+    purpose: Ongoing responsibilities and direction
+  deliver:
+    directory: deliver/
+    purpose: Distinct outputs with their own lifecycle
+  know:
+    directory: know/
+    purpose: Reusable knowledge and continuing dialogues
+project:
+  template: templates/project/
+  required_files: [AGENTS.md, CURRENT.md, START.md]
+  create: when a concrete assignment needs its own home
+  archive_directory: "<area>/archive/"
+  archive_create: on demand with human authorization
+optional_services:
+  naming: services/naming/
+  task_intake: services/task-intake/
+  weekly_focus: services/weekly-focus/
+optional_package_components:
+  dashboard: ../dashboard/
+  examples: ../examples/
+  personal_template: ../personal-template/
